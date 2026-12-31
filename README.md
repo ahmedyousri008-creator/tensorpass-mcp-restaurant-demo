@@ -1,5 +1,10 @@
 # Nile Restaurant — AI chat on the visitor's own AI account + a real MCP server
 
+**Live demo:** https://tensorpass-mcp-restaurant-demo.vercel.app
+**MCP endpoint:** https://tensorpass-mcp-restaurant-demo.vercel.app/api/mcp
+**Repository:** https://github.com/ahmedyousri008-creator/tensorpass-mcp-restaurant-demo
+
+
 A small restaurant site with two halves that fit together:
 
 1. **A menu site** (Next.js 15, React 19, Arabic RTL) with an AI chat panel built on
